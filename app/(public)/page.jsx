@@ -2,6 +2,8 @@ import { supabase } from '@/lib/supabase'
 import Carousel from '@/components/Carousel'
 import Link from 'next/link'
 
+export const dynamic = 'force-dynamic'
+
 const BRANDS = ['BMW', 'Mercedes', 'Infiniti', 'Lamborghini', 'Ford', 'Chevrolet', 'Toyota']
 
 export default async function Home() {

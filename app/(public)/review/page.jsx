@@ -1,3 +1,5 @@
+export const dynamic = 'force-dynamic'
+
 import FormPage from '@/components/FormPage'
 import { submitReview } from '@/app/actions'
 
